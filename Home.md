@@ -1,3 +1,3 @@
 # Nothing to see here
 
-Please see: https://nriothrreion.github.io
+Please go to: https://nriothrreion.github.io
