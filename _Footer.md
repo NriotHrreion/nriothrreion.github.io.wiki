@@ -1,1 +1,1 @@
-_Copyright &copy; 2021 NriotHrreion <[nriot233@gmail.com](mailto:nriot233@gmail.com)>_
+_Copyright &copy; 2022 NriotHrreion <[nriot233@gmail.com](mailto:nriot233@gmail.com)>_
